@@ -46,14 +46,13 @@ const Hero = () => {
       duration: totalDuration,
     }, 0);
 
-    gsap.from(".stat-box", {
-      y: 40,
+    tl.from(".stat-box", {
       opacity: 0,
-      duration: 1,
-      stagger: 0.2,
-      ease: "power3.out",
-      delay: 0.3,
-    });
+      y: 30,
+      duration: totalDuration * 0.4,
+      stagger: totalDuration * 0.15,
+      ease: "power2.out",
+    }, totalDuration * 0.5);
 
   }, { scope: container });
 
